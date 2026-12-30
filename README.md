@@ -2,7 +2,7 @@
 
 A 3D city builder on the real map of Jakarta, by Glenito.
 
-**Play:** https://glenitoyb-ai.github.io/bangun-jakarta/ (desktop browser, about 22 MB on first load)
+**Play:** https://glenitoyb-ai.github.io/bangun-jakarta/ (phone or desktop browser, about 22 MB on first load)
 
 ![Bangun Jakarta](preview.jpg)
 
